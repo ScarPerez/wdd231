@@ -1,6 +1,6 @@
 /* ==============================
    DISCOVER PAGE
-============================== */
+================================ */
 
 .discover-section {
     max-width: 1200px;
@@ -35,9 +35,10 @@
     font-weight: 600;
 }
 
+
 /* ==============================
    SMALL SCREEN: 320px - 640px
-============================== */
+================================ */
 
 .discover-grid {
     display: grid;
@@ -55,7 +56,7 @@
 
 .discover-card {
     background-color: var(--white-color);
-    border: 1px solid #d5dfe7;
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     padding: 1rem;
     box-shadow: 0 3px 10px rgba(29, 61, 94, 0.08);
@@ -141,9 +142,10 @@
     background-color: var(--secondary-color);
 }
 
+
 /* ==============================
    MEDIUM SCREEN: 641px - 1024px
-============================== */
+================================ */
 
 @media screen and (min-width: 641px) and (max-width: 1024px) {
 
@@ -177,9 +179,10 @@
     }
 }
 
+
 /* ==============================
    LARGE SCREEN: 1025px and above
-============================== */
+================================ */
 
 @media screen and (min-width: 1025px) {
 
@@ -211,10 +214,11 @@
     }
 }
 
+
 /* ==============================
    IMAGE HOVER EFFECT
    Only for devices with hover
-============================== */
+================================ */
 
 @media (min-width: 641px) and (hover: hover) {
 
@@ -228,9 +232,10 @@
     }
 }
 
+
 /* ==============================
    REDUCED MOTION
-============================== */
+================================ */
 
 @media (prefers-reduced-motion: reduce) {
 

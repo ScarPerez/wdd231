@@ -1,3 +1,4 @@
+
 /* ==============================
    LARGE SCREEN STYLES
 ================================ */
@@ -14,14 +15,19 @@
         padding: 1.25rem 2rem;
     }
 
+    .header-container nav,
     .main-navigation {
         width: auto;
     }
 
+    .header-container nav ul,
     .main-navigation ul {
+        flex-direction: row;
+        justify-content: flex-end;
         gap: 0.75rem;
     }
 
+    .header-container nav a,
     .main-navigation a {
         font-size: 0.9rem;
         padding: 0.7rem 0.85rem;
@@ -126,6 +132,32 @@
     .footer-development {
         width: 100%;
     }
+
+
+    /* JOIN PAGE */
+
+    .join-section {
+        padding: 3rem 2rem;
+    }
+
+    .join-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .join-layout {
+        grid-template-columns: 1.5fr 1fr;
+        align-items: start;
+        gap: 2rem;
+    }
+
+    .membership-form {
+        padding: 2rem;
+    }
+
+    .membership-levels {
+        position: sticky;
+        top: 1rem;
+    }
 }
 
 
@@ -158,59 +190,5 @@
 
     .spotlights-container {
         grid-template-columns: repeat(3, 1fr);
-    }
-
-}
-
-
-/* ==============================
-   JOIN PAGE - LARGE SCREENS
-================================ */
-
-@media screen and (min-width: 38rem) {
-
-    .join-section {
-        padding: 3rem 2rem;
-    }
-
-    .join-section h1 {
-        font-size: 2.5rem;
-    }
-
-    .join-layout {
-        grid-template-columns: 1.5fr 1fr;
-        align-items: start;
-        gap: 2rem;
-    }
-
-    .membership-form {
-        padding: 2rem;
-    }
-
-    .membership-levels {
-        position: sticky;
-        top: 1rem;
-    }
-}
-
-/* ==============================
-   DESKTOP NAVIGATION
-============================== */
-
-@media screen and (min-width: 38rem) {
-
-    .header-container nav ul.navigation {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: flex-end;
-        gap: 1.5rem;
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .header-container nav ul.navigation li {
-        margin: 0;
     }
 }

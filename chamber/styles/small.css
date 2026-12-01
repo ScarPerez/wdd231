@@ -4,12 +4,24 @@
 ================================ */
 
 :root {
+    /* Brand colors */
     --primary-color: #1D3D5E;
     --secondary-color: #456B8A;
     --background-color: #E8EFF4;
     --white-color: #FFFFFF;
     --text-color: #263746;
 
+    /* Supporting colors */
+    --border-color: #DCE5EC;
+    --muted-text-color: #526575;
+    --input-border-color: #AABBC8;
+    --footer-border-color: #6689A8;
+    --focus-color: #6689F3;
+
+    /* Shadows */
+    --card-shadow: 0 2px 8px rgba(29, 61, 94, 0.08);
+
+    /* Typography */
     --heading-font: "DM Serif Display", serif;
     --body-font: "Inter", sans-serif;
 }
@@ -38,7 +50,7 @@ p {
 
 header {
     background-color: var(--white-color);
-    border-bottom: 1px solid #DCE5EC;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .header-container {
@@ -79,17 +91,25 @@ header {
     color: var(--secondary-color);
 }
 
+.header-container nav,
 .main-navigation {
     width: 100%;
 }
 
+.header-container nav ul,
 .main-navigation ul {
     display: flex;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
     flex-wrap: wrap;
     gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
+.header-container nav a,
 .main-navigation a {
     display: block;
     padding: 0.6rem 0.7rem;
@@ -99,6 +119,8 @@ header {
     border-radius: 4px;
 }
 
+.header-container nav a:hover,
+.header-container nav a[aria-current="page"],
 .main-navigation a:hover,
 .main-navigation a[aria-current="page"] {
     background-color: var(--background-color);
@@ -124,7 +146,7 @@ header {
 .directory-intro {
     max-width: 650px;
     margin-bottom: 1.5rem;
-    color: #526575;
+    color: var(--muted-text-color);
 }
 
 .view-options {
@@ -202,8 +224,18 @@ footer p {
 }
 
 .footer-development {
-    border-top: 1px solid #6689A8;
+    border-top: 1px solid var(--footer-border-color);
     padding-top: 1rem;
+}
+
+footer a,
+footer a:visited {
+    color: var(--white-color);
+}
+
+footer a:hover {
+    color: var(--background-color);
+    text-decoration: underline;
 }
 
 
@@ -213,11 +245,11 @@ footer p {
 
 .member-card {
     background-color: var(--white-color);
-    border: 1px solid #DCE5EC;
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     padding: 1.5rem;
     text-align: center;
-    box-shadow: 0 2px 8px rgba(29, 61, 94, 0.08);
+    box-shadow: var(--card-shadow);
 }
 
 .member-card img {
@@ -251,6 +283,7 @@ footer p {
     background-color: var(--secondary-color);
 }
 
+
 /* LIST VIEW */
 
 .members-list {
@@ -267,19 +300,6 @@ footer p {
 
 .members-list .member-card img {
     max-width: 180px;
-}
-
-
-/* FOOTER LINK CONTRAST */
-
-footer a,
-footer a:visited {
-    color: var(--white-color);
-}
-
-footer a:hover {
-    color: var(--background-color);
-    text-decoration: underline;
 }
 
 
@@ -472,10 +492,10 @@ footer a:hover {
 .spotlight-card {
     padding: 1.5rem;
     background-color: var(--white-color);
-    border: 1px solid #DCE5EC;
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     text-align: center;
-    box-shadow: 0 2px 8px rgba(29, 61, 94, 0.08);
+    box-shadow: var(--card-shadow);
 }
 
 .spotlight-card img {
@@ -515,7 +535,7 @@ footer a:hover {
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #6689F3;
+    outline: 3px solid var(--focus-color);
     outline-offset: 3px;
 }
 
@@ -537,7 +557,7 @@ button:focus-visible {
 
 .join-intro {
     max-width: 650px;
-    color: #526575;
+    color: var(--muted-text-color);
     margin-bottom: 2rem;
 }
 
@@ -575,7 +595,7 @@ button:focus-visible {
 .membership-form textarea {
     width: 100%;
     padding: 0.8rem;
-    border: 1px solid #AABBC8;
+    border: 1px solid var(--input-border-color);
     border-radius: 5px;
     background-color: var(--white-color);
     font-family: var(--body-font);
@@ -585,7 +605,7 @@ button:focus-visible {
 .membership-form input:focus,
 .membership-form select:focus,
 .membership-form textarea:focus {
-    outline: 3px solid #6689F3;
+    outline: 3px solid var(--focus-color);
     outline-offset: 2px;
 }
 
@@ -613,8 +633,8 @@ button:focus-visible {
     padding: 1.25rem;
     border-radius: 8px;
     text-align: center;
-    border: 1px solid #DCE5EC;
-    box-shadow: 0 2px 8px rgba(29, 61, 94, 0.08);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
     opacity: 0;
     animation: cardEntrance 0.7s ease forwards;
 }
@@ -638,7 +658,7 @@ button:focus-visible {
 
 .np-card {
     animation-delay: 0.1s;
-    background-color: #E8EFF4;
+    background-color: var(--background-color);
 }
 
 .bronze-card {
@@ -648,7 +668,7 @@ button:focus-visible {
 
 .silver-card {
     animation-delay: 0.5s;
-    background-color: #DCE5EC;
+    background-color: var(--border-color);
 }
 
 .gold-card {
@@ -708,9 +728,19 @@ dialog li {
     background-color: var(--secondary-color);
 }
 
+
+/* ==============================
+   REDUCED MOTION
+================================ */
+
 @media (prefers-reduced-motion: reduce) {
-    .level-card {
+    .level-card,
+    .hero-button {
         animation: none;
+        transition: none;
+    }
+
+    .level-card {
         opacity: 1;
         transform: none;
     }
