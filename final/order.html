@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Place a homemade dessert order with Cocoa Bliss Bakery. Choose your favorite treats and send us your order request.">
+    <meta name="author" content="Scarlett Perez">
+
+    <title>Place an Order | Cocoa Bliss Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/order.css">
+
+    <script type="module" src="scripts/order.js"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo" aria-label="Cocoa Bliss Bakery home">
+                <img src="images/cocoa-bliss-logo.png"
+                    alt="Cocoa Bliss Bakery logo">
+            </a>
+
+            <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="primary-navigation"
+                aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html" class="nav-order active"
+                    aria-current="page">Order</a>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ORDER INTRODUCTION -->
+        <section class="order-hero">
+
+            <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
+
+            <h1>Place Your Order</h1>
+
+            <p>
+                Choose your favorite homemade treats
+                and let us make your moments sweeter.
+            </p>
+
+        </section>
+
+        <!-- ORDER FORM -->
+        <section class="order-form-section">
+
+            <div class="order-form-heading">
+                <p class="eyebrow">MADE WITH LOVE</p>
+
+                <h2>Let's Make Something Sweet</h2>
+
+                <p>
+                    Complete the form below to send us your
+                    dessert order request.
+                </p>
+            </div>
+
+            <form class="order-form" id="order-form"
+                action="form-action.html" method="post">
+
+                <!-- CUSTOMER INFORMATION -->
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <div class="form-group">
+                        <label for="customer-name">Full Name</label>
+
+                        <input type="text"
+                            id="customer-name"
+                            name="customerName"
+                            autocomplete="name"
+                            placeholder="Your full name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-email">Email Address</label>
+
+                        <input type="email"
+                            id="customer-email"
+                            name="customerEmail"
+                            autocomplete="email"
+                            placeholder="example@email.com"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-phone">Phone Number</label>
+
+                        <input type="tel"
+                            id="customer-phone"
+                            name="customerPhone"
+                            autocomplete="tel"
+                            placeholder="Your phone number"
+                            required>
+                    </div>
+
+                </fieldset>
+
+                <!-- ORDER INFORMATION -->
+                <fieldset>
+                    <legend>Your Dessert Order</legend>
+
+                    <div class="form-group">
+                        <label for="dessert-select">Choose Your Dessert</label>
+
+                        <select id="dessert-select"
+                            name="dessert"
+                            required>
+
+                            <option value="">Select a dessert</option>
+
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Quantity</label>
+
+                        <input type="number"
+                            id="quantity"
+                            name="quantity"
+                            min="1"
+                            max="50"
+                            value="1"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pickup-date">Preferred Pickup Date</label>
+
+                        <input type="date"
+                            id="pickup-date"
+                            name="pickupDate"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special-instructions">
+                            Special Instructions
+                        </label>
+
+                        <textarea id="special-instructions"
+                            name="specialInstructions"
+                            rows="4"
+                            maxlength="300"
+                            placeholder="Tell us about any special requests (optional)."></textarea>
+                    </div>
+
+                </fieldset>
+
+                <!-- FORM SUBMISSION -->
+                <div class="form-submit">
+
+                    <p id="order-message" aria-live="polite"></p>
+
+                    <button type="submit" class="button button-primary">
+                        Submit Order Request
+                    </button>
+
+                    <p class="form-note">
+                        Your order request will be reviewed before confirmation.
+                    </p>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="footer-logo">
+                Cocoa Bliss
+            </a>
+
+            <p>Homemade treats, made with love.</p>
+
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order</a>
+            </nav>
+
+            <p class="copyright">
+                &copy; <span id="current-year"></span> Cocoa Bliss Bakery.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

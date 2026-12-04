@@ -1,0 +1,230 @@
+
+/* ========================================
+   COCOA BLISS BAKERY
+   Order Page Styles
+======================================== */
+
+/* 1. ORDER INTRODUCTION */
+
+.order-hero {
+    background-color: var(--sky-blue);
+    text-align: center;
+    padding: 5rem 5%;
+}
+
+.order-hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+}
+
+.order-hero > p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* 2. ORDER FORM SECTION */
+
+.order-form-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 5rem 5%;
+}
+
+.order-form-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.order-form-heading h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.order-form-heading > p:last-child {
+    font-size: 1.05rem;
+}
+
+/* 3. FORM CONTAINER */
+
+.order-form {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(76, 43, 8, 0.08);
+}
+
+.order-form fieldset {
+    border: none;
+    padding: 0;
+    margin-bottom: 2.5rem;
+}
+
+.order-form legend {
+    width: 100%;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--espresso);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--sky-blue);
+}
+
+/* 4. FORM FIELDS */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    font-weight: 700;
+    color: var(--espresso);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid #D8D0C5;
+    border-radius: 5px;
+    background-color: var(--cream);
+    color: var(--espresso);
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--sky-blue);
+    border-color: var(--espresso);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* 5. FORM SUBMISSION */
+
+.form-submit {
+    text-align: center;
+}
+
+.form-submit button {
+    border: none;
+    cursor: pointer;
+}
+
+.form-note {
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+#order-message {
+    margin-bottom: 1rem;
+}
+
+/* 6. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .order-hero {
+        padding: 3.5rem 6%;
+    }
+
+    .order-form-section {
+        padding: 3.5rem 6%;
+    }
+
+    .order-form {
+        padding: 1.5rem;
+    }
+
+    .order-form-heading h2 {
+        font-size: 2.1rem;
+    }
+
+}
+
+@media screen and (max-width: 420px) {
+
+    .order-form {
+        padding: 1.2rem;
+    }
+
+    .order-form legend {
+        font-size: 1.4rem;
+    }
+
+    .order-hero h1 {
+        font-size: 2.5rem;
+    }
+
+}
+
+/* 7. ORDER CONFIRMATION PAGE */
+
+.confirmation-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.confirmation-content h1 {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    margin-bottom: 1rem;
+}
+
+.confirmation-intro {
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.7;
+}
+
+.order-summary-card {
+    background-color: var(--white);
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(76, 43, 8, 0.08);
+    text-align: left;
+}
+
+.order-summary-card p {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #eee5da;
+    line-height: 1.5;
+}
+
+.order-summary-card p:last-child {
+    border-bottom: none;
+}
+
+.order-summary-card .summary-total {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--espresso);
+}
+
+.confirmation-content .text-link {
+    display: block;
+    margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 600px) {
+
+    .confirmation-section {
+        padding: 3.5rem 6%;
+    }
+
+    .order-summary-card {
+        padding: 1.3rem;
+    }
+
+}

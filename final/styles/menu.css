@@ -1,3 +1,4 @@
+
 /* ========================================
    COCOA BLISS BAKERY
    Menu Page Styles
@@ -44,7 +45,41 @@
     font-size: 1.05rem;
 }
 
-/* 3. DESSERT GRID */
+/* 3. CATEGORY FILTERS */
+
+.category-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px auto 40px;
+}
+
+.filter-button {
+    padding: 10px 22px;
+    border: 1px solid var(--espresso);
+    border-radius: 30px;
+    background-color: transparent;
+    color: var(--espresso);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background-color: var(--espresso);
+    color: var(--white);
+}
+
+.filter-button:focus-visible {
+    outline: 3px solid var(--sky-blue);
+    outline-offset: 4px;
+}
+
+/* 4. DESSERT GRID */
 
 .menu-grid {
     display: grid;
@@ -89,14 +124,14 @@
     font-size: 1.1rem;
 }
 
-/* 4. MENU STATUS MESSAGE */
+/* 5. MENU STATUS MESSAGE */
 
 .menu-message {
     text-align: center;
     margin-bottom: 2rem;
 }
 
-/* 5. RESPONSIVE DESIGN */
+/* 6. RESPONSIVE DESIGN */
 
 @media screen and (max-width: 768px) {
 
