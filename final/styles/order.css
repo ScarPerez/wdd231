@@ -1,4 +1,3 @@
-
 /* ========================================
    COCOA BLISS BAKERY
    Order Page Styles
@@ -18,41 +17,278 @@
 }
 
 .order-hero > p:last-child {
-    max-width: 600px;
+    max-width: 650px;
     margin: 0 auto;
     font-size: 1.1rem;
+    line-height: 1.7;
 }
 
-/* 2. ORDER FORM SECTION */
+/* 2. SECTION HEADINGS */
 
-.order-form-section {
-    max-width: 850px;
-    margin: 0 auto;
-    padding: 5rem 5%;
-}
-
-.order-form-heading {
+.section-heading {
     text-align: center;
-    margin-bottom: 3rem;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
 }
 
-.order-form-heading h2 {
-    font-size: 2.5rem;
+.section-heading h2 {
+    font-size: clamp(2rem, 4vw, 2.7rem);
     margin-bottom: 1rem;
 }
 
-.order-form-heading > p:last-child {
-    font-size: 1.05rem;
+.section-heading > p:last-child {
+    line-height: 1.7;
 }
 
-/* 3. FORM CONTAINER */
+.eyebrow {
+    color: var(--espresso);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    margin-bottom: 0.8rem;
+}
 
+/* 3. PRODUCT SELECTION */
+
+.product-selection {
+    padding: 5rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.order-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.order-product-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(76, 43, 8, 0.07);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(76, 43, 8, 0.12);
+}
+
+.order-product-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.order-product-info {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.order-product-category {
+    color: #80684F;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.order-product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+}
+
+.order-product-description {
+    font-size: 0.92rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    flex: 1;
+}
+
+.order-product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: auto;
+}
+
+.order-product-price {
+    color: var(--espresso);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.add-to-cart {
+    border: none;
+    border-radius: 5px;
+    background-color: var(--espresso);
+    color: var(--white);
+    padding: 0.7rem 0.9rem;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.add-to-cart:hover {
+    background-color: #70451E;
+}
+
+.add-to-cart:focus-visible,
+.quantity-button:focus-visible,
+.remove-item:focus-visible {
+    outline: 3px solid var(--sky-blue);
+    outline-offset: 3px;
+}
+
+/* 4. CHECKOUT SECTION */
+
+.checkout-section {
+    background-color: var(--cream);
+    padding: 5rem 5%;
+}
+
+.checkout-section > .section-heading {
+    margin-bottom: 3rem;
+}
+
+.cart-container,
 .order-form {
+    max-width: 850px;
+    margin: 0 auto;
     background-color: var(--white);
     padding: 2.5rem;
     border-radius: 10px;
     box-shadow: 0 5px 25px rgba(76, 43, 8, 0.08);
 }
+
+.cart-container {
+    margin-bottom: 2rem;
+}
+
+.cart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid var(--sky-blue);
+}
+
+.cart-heading h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+}
+
+#cart-count {
+    color: #80684F;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #80684F;
+    line-height: 1.6;
+}
+
+/* 5. CART ITEMS */
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 85px 1fr auto;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.3rem 0;
+    border-bottom: 1px solid #eee5da;
+}
+
+.cart-item-image {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.cart-item-details h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+.cart-item-details p {
+    color: #80684F;
+    font-size: 0.9rem;
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.7rem;
+}
+
+.quantity-button {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #D8D0C5;
+    border-radius: 4px;
+    background-color: var(--cream);
+    color: var(--espresso);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.cart-quantity {
+    min-width: 20px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.remove-item {
+    border: none;
+    background: none;
+    color: #9B3D32;
+    text-decoration: underline;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.85rem;
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+.cart-item-subtotal {
+    font-weight: 700;
+    color: var(--espresso);
+    white-space: nowrap;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    margin-top: 0.5rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.cart-total strong {
+    font-size: 1.5rem;
+    color: var(--espresso);
+}
+
+/* 6. CUSTOMER FORM */
 
 .order-form fieldset {
     border: none;
@@ -71,8 +307,6 @@
     border-bottom: 1px solid var(--sky-blue);
 }
 
-/* 4. FORM FIELDS */
-
 .form-group {
     display: flex;
     flex-direction: column;
@@ -86,7 +320,6 @@
 }
 
 .form-group input,
-.form-group select,
 .form-group textarea {
     width: 100%;
     padding: 0.9rem 1rem;
@@ -99,7 +332,6 @@
 }
 
 .form-group input:focus,
-.form-group select:focus,
 .form-group textarea:focus {
     outline: 2px solid var(--sky-blue);
     border-color: var(--espresso);
@@ -108,8 +340,6 @@
 .form-group textarea {
     resize: vertical;
 }
-
-/* 5. FORM SUBMISSION */
 
 .form-submit {
     text-align: center;
@@ -123,48 +353,13 @@
 .form-note {
     font-size: 0.9rem;
     margin-top: 1rem;
+    color: #80684F;
 }
 
-#order-message {
-    margin-bottom: 1rem;
-}
-
-/* 6. RESPONSIVE DESIGN */
-
-@media screen and (max-width: 768px) {
-
-    .order-hero {
-        padding: 3.5rem 6%;
-    }
-
-    .order-form-section {
-        padding: 3.5rem 6%;
-    }
-
-    .order-form {
-        padding: 1.5rem;
-    }
-
-    .order-form-heading h2 {
-        font-size: 2.1rem;
-    }
-
-}
-
-@media screen and (max-width: 420px) {
-
-    .order-form {
-        padding: 1.2rem;
-    }
-
-    .order-form legend {
-        font-size: 1.4rem;
-    }
-
-    .order-hero h1 {
-        font-size: 2.5rem;
-    }
-
+.order-message {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
 }
 
 /* 7. ORDER CONFIRMATION PAGE */
@@ -196,14 +391,24 @@
     text-align: left;
 }
 
-.order-summary-card p {
-    padding: 0.7rem 0;
+.order-summary-card h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 1.2rem;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 0;
     border-bottom: 1px solid #eee5da;
     line-height: 1.5;
 }
 
-.order-summary-card p:last-child {
-    border-bottom: none;
+.order-summary-card > p {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #eee5da;
+    line-height: 1.5;
 }
 
 .order-summary-card .summary-total {
@@ -217,14 +422,79 @@
     margin-top: 1.5rem;
 }
 
-@media screen and (max-width: 600px) {
+/* 8. RESPONSIVE DESIGN */
 
-    .confirmation-section {
+@media screen and (max-width: 1000px) {
+    .order-product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .order-hero {
         padding: 3.5rem 6%;
     }
 
-    .order-summary-card {
-        padding: 1.3rem;
+    .product-selection,
+    .checkout-section {
+        padding: 3.5rem 6%;
     }
 
+    .order-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.2rem;
+    }
+
+    .cart-container,
+    .order-form {
+        padding: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .order-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .order-product-card {
+        max-width: 420px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .cart-container,
+    .order-form {
+        padding: 1.2rem;
+    }
+
+    .cart-item {
+        grid-template-columns: 65px 1fr;
+        gap: 0.8rem;
+    }
+
+    .cart-item-image {
+        width: 65px;
+        height: 65px;
+    }
+
+    .cart-item-subtotal {
+        grid-column: 2;
+    }
+
+    .cart-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cart-total {
+        font-size: 1.05rem;
+    }
+
+    .cart-total strong {
+        font-size: 1.3rem;
+    }
+
+    .order-hero h1 {
+        font-size: 2.5rem;
+    }
 }

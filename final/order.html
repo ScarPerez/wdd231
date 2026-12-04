@@ -1,18 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Place a homemade dessert order with Cocoa Bliss Bakery. Choose your favorite treats and send us your order request.">
-    <meta name="author" content="Scarlett Perez">
-
+    <meta name="description" content="Choose your favorite homemade desserts and place your order at Cocoa Bliss Bakery.">
+    <meta name="author" content="Cocoa Bliss Bakery">
     <title>Place an Order | Cocoa Bliss Bakery</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/order.css">
@@ -21,206 +18,141 @@
 </head>
 
 <body>
-
     <header class="site-header">
         <div class="header-container">
-
-            <a href="index.html" class="logo" aria-label="Cocoa Bliss Bakery home">
-                <img src="images/cocoa-bliss-logo.png"
-                    alt="Cocoa Bliss Bakery logo">
+            <a href="index.html" class="logo">
+                <img src="images/cocoa-bliss-logo.png" alt="Cocoa Bliss Bakery">
             </a>
 
             <button class="menu-toggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="primary-navigation">
-
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-navigation">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <nav class="navigation" id="primary-navigation"
-                aria-label="Main navigation">
-
+            <nav class="navigation" id="primary-navigation">
                 <a href="index.html">Home</a>
                 <a href="menu.html">Menu</a>
-                <a href="order.html" class="nav-order active"
-                    aria-current="page">Order</a>
-
+                <a href="order.html" class="active" aria-current="page">Order</a>
             </nav>
         </div>
     </header>
 
     <main>
-
-        <!-- ORDER INTRODUCTION -->
         <section class="order-hero">
-
-            <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
-
-            <h1>Place Your Order</h1>
-
-            <p>
-                Choose your favorite homemade treats
-                and let us make your moments sweeter.
-            </p>
-
+            <p class="eyebrow">A little sweetness goes a long way</p>
+            <h1>Make Your Order</h1>
+            <p>Choose your favorite treats, add them to your cart, and get ready to enjoy something delicious.</p>
         </section>
 
-        <!-- ORDER FORM -->
-        <section class="order-form-section">
-
-            <div class="order-form-heading">
-                <p class="eyebrow">MADE WITH LOVE</p>
-
-                <h2>Let's Make Something Sweet</h2>
-
-                <p>
-                    Complete the form below to send us your
-                    dessert order request.
-                </p>
+        <section class="product-selection">
+            <div class="section-heading">
+                <p class="eyebrow">Freshly made with love</p>
+                <h2>Choose Your Desserts</h2>
+                <p>Explore our selection and add as many treats as you like.</p>
             </div>
 
-            <form class="order-form" id="order-form"
-                action="form-action.html" method="post">
+            <p id="products-message" class="order-message" aria-live="polite">
+                Loading our delicious desserts...
+            </p>
 
-                <!-- CUSTOMER INFORMATION -->
+            <div class="order-product-grid" id="order-product-grid">
+                <!-- Dessert products are added here with JavaScript. -->
+            </div>
+        </section>
+
+        <section class="checkout-section" id="checkout">
+            <div class="section-heading">
+                <p class="eyebrow">Almost there</p>
+                <h2>Your Cart & Checkout</h2>
+                <p>Review your treats and enter your information to complete your order.</p>
+            </div>
+
+            <div class="cart-container">
+                <div class="cart-heading">
+                    <h3>Your Shopping Cart</h3>
+                    <span id="cart-count">0 items</span>
+                </div>
+
+                <div id="cart-items" aria-live="polite">
+                    <p class="empty-cart">Your cart is empty. Add some delicious treats!</p>
+                </div>
+
+                <div class="cart-total">
+                    <span>Order Total</span>
+                    <strong id="cart-total">Q0.00</strong>
+                </div>
+            </div>
+
+            <form class="order-form" id="order-form" action="form-action.html" method="get">
                 <fieldset>
-                    <legend>Personal Information</legend>
+                    <legend>Your Information</legend>
 
                     <div class="form-group">
                         <label for="customer-name">Full Name</label>
-
                         <input type="text"
-                            id="customer-name"
-                            name="customerName"
-                            autocomplete="name"
-                            placeholder="Your full name"
-                            required>
+                               id="customer-name"
+                               name="customerName"
+                               autocomplete="name"
+                               required>
                     </div>
 
                     <div class="form-group">
                         <label for="customer-email">Email Address</label>
-
                         <input type="email"
-                            id="customer-email"
-                            name="customerEmail"
-                            autocomplete="email"
-                            placeholder="example@email.com"
-                            required>
+                               id="customer-email"
+                               name="customerEmail"
+                               autocomplete="email"
+                               required>
                     </div>
 
                     <div class="form-group">
                         <label for="customer-phone">Phone Number</label>
-
                         <input type="tel"
-                            id="customer-phone"
-                            name="customerPhone"
-                            autocomplete="tel"
-                            placeholder="Your phone number"
-                            required>
+                               id="customer-phone"
+                               name="customerPhone"
+                               autocomplete="tel"
+                               required>
                     </div>
-
                 </fieldset>
 
-                <!-- ORDER INFORMATION -->
                 <fieldset>
-                    <legend>Your Dessert Order</legend>
+                    <legend>Pickup Details</legend>
 
                     <div class="form-group">
-                        <label for="dessert-select">Choose Your Dessert</label>
-
-                        <select id="dessert-select"
-                            name="dessert"
-                            required>
-
-                            <option value="">Select a dessert</option>
-
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="quantity">Quantity</label>
-
-                        <input type="number"
-                            id="quantity"
-                            name="quantity"
-                            min="1"
-                            max="50"
-                            value="1"
-                            required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="pickup-date">Preferred Pickup Date</label>
-
+                        <label for="pickup-date">Pickup Date</label>
                         <input type="date"
-                            id="pickup-date"
-                            name="pickupDate"
-                            required>
+                               id="pickup-date"
+                               name="pickupDate"
+                               required>
                     </div>
 
                     <div class="form-group">
-                        <label for="special-instructions">
-                            Special Instructions
-                        </label>
-
+                        <label for="special-instructions">Special Instructions (Optional)</label>
                         <textarea id="special-instructions"
-                            name="specialInstructions"
-                            rows="4"
-                            maxlength="300"
-                            placeholder="Tell us about any special requests (optional)."></textarea>
+                                  name="specialInstructions"
+                                  rows="4"
+                                  maxlength="300"
+                                  placeholder="Let us know if you have any special requests..."></textarea>
                     </div>
-
                 </fieldset>
 
-                <!-- FORM SUBMISSION -->
                 <div class="form-submit">
-
-                    <p id="order-message" aria-live="polite"></p>
-
-                    <button type="submit" class="button button-primary">
-                        Submit Order Request
-                    </button>
-
-                    <p class="form-note">
-                        Your order request will be reviewed before confirmation.
-                    </p>
-
+                    <p id="order-message" class="order-message" aria-live="polite"></p>
+                    <button type="submit" class="button">Place My Order</button>
+                    <p class="form-note">Please review your cart before placing your order.</p>
                 </div>
-
             </form>
-
         </section>
-
     </main>
 
     <footer class="site-footer">
-
         <div class="footer-content">
-
-            <a href="index.html" class="footer-logo">
-                Cocoa Bliss
-            </a>
-
-            <p>Homemade treats, made with love.</p>
-
-            <nav class="footer-navigation" aria-label="Footer navigation">
-                <a href="index.html">Home</a>
-                <a href="menu.html">Menu</a>
-                <a href="order.html">Order</a>
-            </nav>
-
-            <p class="copyright">
-                &copy; <span id="current-year"></span> Cocoa Bliss Bakery.
-                All rights reserved.
-            </p>
-
+            <p>&copy; <span id="current-year"></span> Cocoa Bliss Bakery. All rights reserved.</p>
         </div>
-
     </footer>
-
 </body>
 </html>
