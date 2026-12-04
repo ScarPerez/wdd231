@@ -1,0 +1,146 @@
+[
+    {
+        "id": 1,
+        "name": "Chocolate Brownie",
+        "category": "Chocolate",
+        "description": "Rich, fudgy, and full of chocolate flavor.",
+        "price": 18,
+        "image": "images/brownie.jpg",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "name": "Chocolate Chip Cookies",
+        "category": "Cookies",
+        "description": "Golden cookies with delicious chocolate chips.",
+        "price": 12,
+        "image": "images/cookies.jpg",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "name": "Classic Flan",
+        "category": "Traditional Desserts",
+        "description": "Smooth, creamy, and topped with caramel.",
+        "price": 25,
+        "image": "images/flan.jpg",
+        "featured": true
+    },
+    {
+        "id": 4,
+        "name": "Chocolate Cake",
+        "category": "Cakes",
+        "description": "Moist chocolate layers with a creamy frosting.",
+        "price": 45,
+        "image": "images/chocolate-cake.jpg",
+        "featured": false
+    },{
+        "id": 5,
+        "name": "Chocolate Tart",
+        "category": "Chocolate",
+        "description": "A delicate crust filled with rich chocolate.",
+        "price": 30,
+        "image": "images/chocolate-tart.jpg",
+        "featured": true
+    },
+
+    {
+        "id": 6,
+        "name": "Cinnamon Rolls",
+        "category": "Bakery",
+        "description": "Soft cinnamon rolls topped with sweet icing.",
+        "price": 20,
+        "image": "images/cinnamon-rolls.jpg",
+        "featured": false
+    },
+    {
+        "id": 7,
+        "name": "Butter Croissants",
+        "category": "Bakery",
+        "description": "Flaky, golden pastries with a buttery center.",
+        "price": 18,
+        "image": "images/croissants.jpg",
+        "featured": false
+    },
+    {
+        "id": 8,
+        "name": "Banana Bread",
+        "category": "Bread",
+        "description": "A soft homemade loaf made with ripe bananas.",
+        "price": 28,
+        "image": "images/banana-bread.jpg",
+        "featured": false
+    },
+    {
+        "id": 9,
+        "name": "Whole Wheat Bread",
+        "category": "Bread",
+        "description": "A wholesome loaf with a hearty homemade flavor.",
+        "price": 25,
+        "image": "images/whole-wheat-bread.jpg",
+        "featured": false
+    },
+    {
+        "id": 10,
+        "name": "French Macarons",
+        "category": "French Pastries",
+        "description": "Colorful almond cookies with a delicate filling.",
+        "price": 15,
+        "image": "images/macarons.jpg",
+        "featured": false
+    },
+    {
+        "id": 11,
+        "name": "Alfajores",
+        "category": "Traditional Desserts",
+        "description": "Tender cookies filled with dulce de leche.",
+        "price": 18,
+        "image": "images/alfajores.jpg",
+        "featured": false
+    },
+    {
+        "id": 12,
+        "name": "Strawberry Cake",
+        "category": "Cakes",
+        "description": "Light cake layers with a sweet strawberry filling.",
+        "price": 45,
+        "image": "images/strawberry-cake.jpg",
+        "featured": false
+    },
+    {
+        "id": 13,
+        "name": "Vanilla Cupcakes",
+        "category": "Cakes",
+        "description": "Fluffy vanilla cupcakes topped with creamy frosting.",
+        "price": 15,
+        "image": "images/vanilla-cupcakes.jpg",
+        "featured": false
+    },
+    {
+        "id": 14,
+        "name": "Carrot Cake",
+        "category": "Cakes",
+        "description": "Moist spiced cake with a smooth cream cheese frosting.",
+        "price": 40,
+        "image": "images/carrot-cake.jpg",
+        "featured": false
+    },
+    {
+        "id": 15,
+        "name": "Lemon Tart",
+        "category": "French Pastries",
+        "description": "A buttery crust filled with bright lemon cream.",
+        "price": 30,
+        "image": "images/lemon-tart.jpg",
+        "featured": false
+    },
+    {
+        "id": 16,
+        "name": "Traditional Buñuelos",
+        "category": "Traditional Desserts",
+        "description": "Golden crispy treats served with sweet syrup.",
+        "price": 15,
+        "image": "images/bunuelos.jpg",
+        "featured": false
+    }
+]

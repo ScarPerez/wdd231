@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Cocoa Bliss Bakery, explore our homemade desserts, and find your next sweet favorite.">
+    <meta name="author" content="Scarlett Perez">
+
+    <title>Cocoa Bliss Bakery | Homemade Desserts</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo" aria-label="Cocoa Bliss Bakery home">
+                <img src="images/cocoa-bliss-logo.png"
+                    alt="Cocoa Bliss Bakery logo">
+            </a>
+
+            <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="primary-navigation"
+                aria-label="Main navigation">
+
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html" class="nav-order">Order</a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
+
+                <h1>Welcome to Cocoa Bliss</h1>
+
+                <p class="hero-description">
+                    Homemade treats, sweet moments, and a little
+                    happiness in every bite.
+                </p>
+
+                <a href="menu.html" class="button button-primary">
+                    Explore Menu
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero-desserts.jpg"
+                    alt="A selection of freshly baked homemade desserts">
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+                <p class="eyebrow">OUR STORY</p>
+
+                <h2>About Our Bakery</h2>
+
+                <p>
+                    At Cocoa Bliss, we believe that the sweetest
+                    moments are made with love. Our bakery brings
+                    together homemade flavors and delightful treats
+                    to make every occasion a little more special.
+                </p>
+
+                <a href="menu.html" class="text-link">
+                    Discover our treats
+                </a>
+            </div>
+
+        </section>
+
+        <!-- FEATURED DESSERTS -->
+        <section class="featured-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">MADE WITH LOVE</p>
+
+                <h2>Featured Desserts</h2>
+
+                <p>
+                    A few of our favorite treats, made to make
+                    your day sweeter.
+                </p>
+            </div>
+
+            <div class="featured-grid">
+
+                <article class="dessert-card">
+                    <img src="images/brownie.jpg"
+                        alt="Rich chocolate brownie">
+
+                    <div class="dessert-info">
+                        <h3>Chocolate Brownie</h3>
+                        <p>Rich, fudgy, and full of chocolate flavor.</p>
+                    </div>
+                </article>
+
+                <article class="dessert-card">
+                    <img src="images/cookies.jpg"
+                        alt="Freshly baked chocolate chip cookies">
+
+                    <div class="dessert-info">
+                        <h3>Chocolate Chip Cookies</h3>
+                        <p>Golden cookies with delicious chocolate chips.</p>
+                    </div>
+                </article>
+
+                <article class="dessert-card">
+                    <img src="images/flan.jpg"
+                        alt="Homemade creamy caramel flan">
+
+                    <div class="dessert-info">
+                        <h3>Classic Flan</h3>
+                        <p>Smooth, creamy, and topped with caramel.</p>
+                    </div>
+                </article>
+
+                <article class="dessert-card">
+                    <img src="images/chocolate-tart.jpg"
+                        alt="Chocolate tart with a rich filling">
+
+                    <div class="dessert-info">
+                        <h3>Chocolate Tart</h3>
+                        <p>A delicate crust filled with rich chocolate.</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="featured-link">
+                <a href="menu.html" class="button button-secondary">
+                    View Full Menu
+                </a>
+            </div>
+
+        </section>
+
+        <!-- ORDER CALL TO ACTION -->
+        <section class="order-section">
+
+            <div class="order-content">
+                <p class="eyebrow">SOMETHING SPECIAL IS WAITING</p>
+
+                <h2>Make Every Moment Sweeter</h2>
+
+                <p>
+                    Planning a celebration or simply craving
+                    something delicious? Let us make it special.
+                </p>
+
+                <a href="order.html" class="button button-light">
+                    Place an Order
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="footer-logo">
+                Cocoa Bliss
+            </a>
+
+            <p>Homemade treats, made with love.</p>
+
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order</a>
+            </nav>
+
+            <p class="copyright">
+                &copy; <span id="current-year"></span> Cocoa Bliss Bakery.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

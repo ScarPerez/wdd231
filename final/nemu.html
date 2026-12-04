@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the Cocoa Bliss Bakery dessert menu, featuring homemade brownies, cookies, flan, and chocolate treats.">
+    <meta name="author" content="Scarlett Perez">
+
+    <title>Our Menu | Cocoa Bliss Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/menu.css">
+
+    <script type="module" src="scripts/menu.js"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo" aria-label="Cocoa Bliss Bakery home">
+                <img src="images/cocoa-bliss-logo.png"
+                    alt="Cocoa Bliss Bakery logo">
+            </a>
+
+            <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="primary-navigation"
+                aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active" aria-current="page">Menu</a>
+                <a href="order.html" class="nav-order">Order</a>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- MENU INTRODUCTION -->
+        <section class="menu-hero">
+
+            <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
+
+            <h1>Our Dessert Menu</h1>
+
+            <p>
+                Discover homemade treats crafted with love.
+                Find your next favorite sweet moment.
+            </p>
+
+        </section>
+
+        <!-- DESSERT CATALOG -->
+        <section class="menu-catalog">
+
+            <div class="menu-heading">
+                <h2>Our Homemade Treats</h2>
+
+                <p>
+                    Fresh flavors and delightful desserts
+                    for every occasion.
+                </p>
+            </div>
+
+            <p id="menu-message" class="menu-message" aria-live="polite">
+                Loading our delicious desserts...
+            </p>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- JavaScript will display dessert cards here -->
+            </div>
+
+        </section>
+
+        <!-- ORDER CALL TO ACTION -->
+        <section class="order-section">
+
+            <div class="order-content">
+
+                <p class="eyebrow">MADE FOR YOUR SPECIAL MOMENTS</p>
+
+                <h2>Found Something You Love?</h2>
+
+                <p>
+                    Make your moments sweeter with a homemade
+                    treat from Cocoa Bliss.
+                </p>
+
+                <a href="order.html" class="button button-light">
+                    Place an Order
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="footer-logo">
+                Cocoa Bliss
+            </a>
+
+            <p>Homemade treats, made with love.</p>
+
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order</a>
+            </nav>
+
+            <p class="copyright">
+                &copy; <span id="current-year"></span> Cocoa Bliss Bakery.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

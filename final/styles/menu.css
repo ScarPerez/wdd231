@@ -1,0 +1,136 @@
+/* ========================================
+   COCOA BLISS BAKERY
+   Menu Page Styles
+======================================== */
+
+/* 1. MENU INTRODUCTION */
+
+.menu-hero {
+    background-color: var(--sky-blue);
+    text-align: center;
+    padding: 5rem 5%;
+}
+
+.menu-hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+}
+
+.menu-hero > p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* 2. MENU CATALOG */
+
+.menu-catalog {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5rem 5%;
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.menu-heading h2 {
+    font-size: 2.6rem;
+    margin-bottom: 1rem;
+}
+
+.menu-heading p {
+    font-size: 1.05rem;
+}
+
+/* 3. DESSERT GRID */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.menu-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(76, 43, 8, 0.12);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.menu-card-info {
+    padding: 1.4rem;
+}
+
+.menu-card-info h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+}
+
+.menu-card-info p {
+    margin-bottom: 0.8rem;
+}
+
+.menu-card-price {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* 4. MENU STATUS MESSAGE */
+
+.menu-message {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* 5. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .menu-hero {
+        padding: 3.5rem 6%;
+    }
+
+    .menu-catalog {
+        padding: 3.5rem 6%;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .menu-card img {
+        height: 190px;
+    }
+
+}
+
+@media screen and (max-width: 420px) {
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-card img {
+        height: 230px;
+    }
+
+    .menu-heading h2 {
+        font-size: 2.2rem;
+    }
+
+}
