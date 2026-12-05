@@ -1,0 +1,239 @@
+/* =========================================
+   COCOA BLISS BAKERY
+   Home Page Stylesheet
+========================================= */
+
+/* 1. HERO SECTION */
+
+.hero {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 4rem 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+    min-height: 550px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4.8rem);
+    margin-bottom: 1.5rem;
+}
+
+.hero-description {
+    font-size: 1.15rem;
+    max-width: 480px;
+    margin-bottom: 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* 2. ABOUT SECTION */
+
+.about-section {
+    background-color: var(--sky-blue);
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-content h2 {
+    font-size: 2.7rem;
+    margin-bottom: 1.2rem;
+}
+
+.about-content > p:not(.eyebrow) {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+}
+
+/* 3. FEATURED DESSERTS */
+
+.featured-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5rem 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-heading h2 {
+    font-size: 2.7rem;
+    margin-bottom: 1rem;
+}
+
+.section-heading > p:last-child {
+    font-size: 1.05rem;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.dessert-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.dessert-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(76, 43, 8, 0.12);
+}
+
+.dessert-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.dessert-info {
+    padding: 1.3rem;
+}
+
+.dessert-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+}
+
+.dessert-info p {
+    font-size: 0.95rem;
+}
+
+.featured-link {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+/* 4. ORDER SECTION */
+
+.order-section {
+    background-color: var(--sky-blue);
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.order-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.order-content h2 {
+    font-size: 2.7rem;
+    margin-bottom: 1.2rem;
+}
+
+.order-content p:not(.eyebrow) {
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+}
+
+/* 5. TABLET AND MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    /* Hero */
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 3rem 6%;
+        gap: 2rem;
+    }
+
+    .hero-content {
+        margin: 0 auto;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        height: 330px;
+    }
+
+    /* About */
+
+    .about-section {
+        padding: 3.5rem 6%;
+    }
+
+    /* Featured desserts */
+
+    .featured-section {
+        padding: 3.5rem 6%;
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+    .dessert-card img {
+        height: 180px;
+    }
+
+    .dessert-info {
+        padding: 1rem;
+    }
+
+    /* Order */
+
+    .order-section {
+        padding: 3.5rem 6%;
+    }
+}
+
+/* 6. SMALL PHONES */
+
+@media screen and (max-width: 420px) {
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .order-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .dessert-card img {
+        height: 145px;
+    }
+
+    .dessert-info h3 {
+        font-size: 1.1rem;
+    }
+
+    .dessert-info p {
+        font-size: 0.85rem;
+    }
+}
