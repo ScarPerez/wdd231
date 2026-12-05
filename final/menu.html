@@ -10,10 +10,21 @@
 
     <title>Our Menu | Cocoa Bliss Bakery</title>
 
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cocoa Bliss Bakery">
+    <meta property="og:title" content="Our Menu | Cocoa Bliss Bakery">
+    <meta property="og:description" content="Explore homemade brownies, cookies, cakes, flan, and delicious treats at Cocoa Bliss Bakery.">
+    <meta property="og:image" content="https://scarperez.github.io/wdd231/final/images/cocoa-bliss-logo.png">
+    <meta property="og:url" content="https://scarperez.github.io/wdd231/final/menu.html">
+
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+    <link rel="icon" href="images/favicon.ico">
+    
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/menu.css">
 
@@ -118,6 +129,41 @@
             </div>
 
         </section>
+
+        <!-- DESSERT DETAILS MODAL -->
+        <dialog class="dessert-dialog" id="dessert-dialog"
+            aria-labelledby="dialog-title"
+            aria-describedby="dialog-description">
+
+            <div class="dialog-content">
+
+                <button class="dialog-close" id="dialog-close"
+                    type="button"
+                    aria-label="Close dessert details">
+                    &times;
+                </button>
+
+                <img id="dialog-image" src="" alt="">
+
+                <div class="dialog-info">
+
+                    <p class="eyebrow" id="dialog-category"></p>
+
+                    <h2 id="dialog-title"></h2>
+
+                    <p id="dialog-description"></p>
+
+                    <p class="dialog-price" id="dialog-price"></p>
+
+                    <a href="order.html" class="button">
+                        Start an Order
+                    </a>
+
+                </div>
+
+            </div>
+
+        </dialog>
 
     </main>
 

@@ -1,4 +1,3 @@
-
 /* ========================================
    COCOA BLISS BAKERY
    Menu Page JavaScript
@@ -12,14 +11,22 @@ const menuGrid = document.querySelector('#menu-grid');
 const menuMessage = document.querySelector('#menu-message');
 const categoryFilters = document.querySelector('#category-filters');
 
+const dessertDialog = document.querySelector('#dessert-dialog');
+const dialogClose = document.querySelector('#dialog-close');
+const dialogImage = document.querySelector('#dialog-image');
+const dialogCategory = document.querySelector('#dialog-category');
+const dialogTitle = document.querySelector('#dialog-title');
+const dialogDescription = document.querySelector('#dialog-description');
+const dialogPrice = document.querySelector('#dialog-price');
+
+let allDesserts = [];
+
 // 2. DISPLAY DESSERTS
 
 function displayDesserts(desserts) {
 
-    // Clear previous content
     menuGrid.innerHTML = '';
 
-    // Create a card for every dessert
     desserts.forEach((dessert) => {
 
         const card = document.createElement('article');
@@ -47,20 +54,84 @@ function displayDesserts(desserts) {
         price.classList.add('menu-card-price');
         price.textContent = `Q${dessert.price.toFixed(2)}`;
 
-        // Add elements to the card
-        info.append(category, name, description, price);
-        card.append(image, info);
+        const detailsButton = document.createElement('button');
+        detailsButton.type = 'button';
+        detailsButton.classList.add('details-button');
+        detailsButton.textContent = 'View Details';
+        detailsButton.setAttribute(
+            'aria-label',
+            `View details for ${dessert.name}`
+        );
+        detailsButton.dataset.dessertId = dessert.id;
 
-        // Add card to the menu grid
+        info.append(
+            category,
+            name,
+            description,
+            price,
+            detailsButton
+        );
+
+        card.append(image, info);
         menuGrid.appendChild(card);
     });
 }
 
-// 3. CREATE CATEGORY FILTERS
+// 3. OPEN DESSERT DETAILS MODAL
+
+function openDessertDialog(dessertId) {
+
+    const dessert = allDesserts.find(
+        (item) => String(item.id) === String(dessertId)
+    );
+
+    if (!dessert) {
+        return;
+    }
+
+    dialogImage.src = dessert.image;
+    dialogImage.alt = dessert.name;
+
+    dialogCategory.textContent = dessert.category;
+    dialogTitle.textContent = dessert.name;
+    dialogDescription.textContent = dessert.description;
+    dialogPrice.textContent = `Q${dessert.price.toFixed(2)}`;
+
+    dessertDialog.showModal();
+}
+
+// Listen for clicks on dynamically generated buttons
+
+menuGrid.addEventListener('click', (event) => {
+
+    const detailsButton = event.target.closest('.details-button');
+
+    if (detailsButton) {
+        openDessertDialog(detailsButton.dataset.dessertId);
+    }
+});
+
+// 4. CLOSE MODAL
+
+dialogClose.addEventListener('click', () => {
+    dessertDialog.close();
+});
+
+// Close when clicking outside the modal content
+
+dessertDialog.addEventListener('click', (event) => {
+
+    if (event.target === dessertDialog) {
+        dessertDialog.close();
+    }
+});
+
+// The Escape key is handled automatically by the dialog element.
+
+// 5. CREATE CATEGORY FILTERS
 
 function createFilters(desserts) {
 
-    // Get unique categories from the dessert data
     const categories = [
         'All',
         ...new Set(desserts.map((dessert) => dessert.category))
@@ -68,7 +139,6 @@ function createFilters(desserts) {
 
     categoryFilters.innerHTML = '';
 
-    // Create a button for every category
     categories.forEach((category) => {
 
         const button = document.createElement('button');
@@ -83,7 +153,6 @@ function createFilters(desserts) {
 
         button.setAttribute('aria-pressed', category === 'All');
 
-        // Filter desserts when a button is clicked
         button.addEventListener('click', () => {
 
             const filteredDesserts = category === 'All'
@@ -97,7 +166,6 @@ function createFilters(desserts) {
             menuMessage.textContent =
                 `Showing ${filteredDesserts.length} desserts.`;
 
-            // Update active button
             categoryFilters.querySelectorAll('button').forEach((filter) => {
 
                 const isActive = filter.textContent === category;
@@ -111,23 +179,24 @@ function createFilters(desserts) {
     });
 }
 
-// 4. LOAD DESSERTS
+// 6. LOAD DESSERTS
 
 async function loadDesserts() {
 
     try {
+
         menuMessage.textContent = 'Loading our delicious desserts...';
 
-        const desserts = await getDesserts();
+        allDesserts = await getDesserts();
 
-        // Create filters and display all desserts
-        createFilters(desserts);
-        displayDesserts(desserts);
+        createFilters(allDesserts);
+        displayDesserts(allDesserts);
 
         menuMessage.textContent =
-            `Discover our ${desserts.length} homemade treats!`;
+            `Discover our ${allDesserts.length} homemade treats!`;
 
     } catch (error) {
+
         console.error('Error loading menu:', error);
 
         menuMessage.textContent =
@@ -135,7 +204,7 @@ async function loadDesserts() {
     }
 }
 
-// 5. MOBILE NAVIGATION
+// 7. MOBILE NAVIGATION
 
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.navigation');
@@ -155,7 +224,7 @@ if (menuToggle && navigation) {
     });
 }
 
-// 6. AUTOMATIC FOOTER YEAR
+// 8. AUTOMATIC FOOTER YEAR
 
 const currentYear = document.querySelector('#current-year');
 
@@ -163,6 +232,6 @@ if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
 }
 
-// 7. START THE MENU
+// 9. START THE MENU
 
 loadDesserts();
