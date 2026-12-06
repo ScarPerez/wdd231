@@ -287,3 +287,44 @@
     }
 
 }
+
+/* 10. ORDER CALL TO ACTION */
+
+.order-section {
+    background-color: var(--sky-blue);
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.order-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.order-content h2 {
+    font-size: 2.7rem;
+    margin-bottom: 1.2rem;
+}
+
+.order-content p:not(.eyebrow) {
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+}
+
+/* ORDER CTA RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .order-section {
+        padding: 3.5rem 6%;
+    }
+
+}
+
+@media screen and (max-width: 420px) {
+
+    .order-content h2 {
+        font-size: 2.2rem;
+    }
+
+}
